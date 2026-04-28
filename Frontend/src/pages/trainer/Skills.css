@@ -1,0 +1,65 @@
+.card1 {
+  height: auto;              /* let content decide height */
+  width: 100%;               /* full width on small screens */
+  max-width: 600px;          /* limit width on larger screens */
+  border-radius: 30px;
+  box-shadow: 0px 3px 1px 5px rgb(21, 6, 241);
+  padding: 20px;
+}
+
+.addskill {
+  justify-content: center;
+}
+
+.addskill input {
+  height: 50px;
+  width: 100%;               /* responsive width */
+  max-width: 450px;          /* cap width on large screens */
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+#skilldes {
+  height: 200px;
+  width: 100%;               /* responsive width */
+  max-width: 450px;
+  border-radius: 30px;
+}
+
+.table thead th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;          /* slightly smaller for mobile */
+  letter-spacing: 0.5px;
+  padding: 10px;
+}
+
+.table tbody td {
+  padding: 10px;
+  vertical-align: middle;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .card1 {
+    max-width: 90%;          /* shrink card on tablets */
+  }
+  .addskill input,
+  #skilldes {
+    max-width: 100%;         /* full width on tablets */
+  }
+  .table {
+    font-size: 0.85rem;       /* smaller text for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;        /* smaller heading */
+    text-align: center;
+  }
+  .btn {
+    font-size: 1rem;          /* smaller button text */
+    padding: 8px 12px;
+  }
+}
