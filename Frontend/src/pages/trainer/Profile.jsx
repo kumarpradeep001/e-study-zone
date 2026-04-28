@@ -8,7 +8,7 @@ const Profile = () => {
 
   const handleFetch = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/api/user/getuser/${userId}`);
+      const res = await axios.get(`https://e-study-zone-semv.onrender.com/api/user/getuser/${userId}`);
       setData(res.data.data);
       console.log(res);
     } catch (er) {

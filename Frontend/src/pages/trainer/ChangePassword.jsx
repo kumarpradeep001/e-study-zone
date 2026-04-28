@@ -21,7 +21,7 @@ const ChangePassword = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/user/change-password",
+        "https://e-study-zone-semv.onrender.com/api/user/change-password",
         {
           userId,
           ...data,

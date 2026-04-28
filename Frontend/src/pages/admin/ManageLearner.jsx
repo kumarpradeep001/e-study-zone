@@ -7,7 +7,7 @@ const ManageLearner = () => {
   //  Get all learners
   const fetchLearners = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/learners");
+      const res = await axios.get("https://e-study-zone-semv.onrender.com/api/learners");
       setLearners(res.data);
     } catch (error) {
       console.log(error);
@@ -21,7 +21,7 @@ const ManageLearner = () => {
   // Delete learner
   const handleDelete = async (id) => {
     try {
-      await axios.delete(`http://localhost:5000/api/learners/${id}`);
+      await axios.delete(`https://e-study-zone-semv.onrender.com/api/learners/${id}`);
       alert("Learner deleted successfully");
       fetchLearners(); // refresh list
     } catch (error) {

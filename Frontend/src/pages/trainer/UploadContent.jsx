@@ -14,7 +14,7 @@ const UploadContent =  () => {
   });
  
   const handleFetch = async()=>{
-      const res = await axios.get(`http://localhost:5000/api/getskill/${userId}`)
+      const res = await axios.get(`https://e-study-zone-semv.onrender.com/api/getskill/${userId}`)
       console.log(res.data);
       setData(res.data.data)
   }
@@ -35,7 +35,7 @@ const handleChange = (e)=>{
 // console.log(form);
 const handleSubmit = async(e)=>{
   e.preventDefault();
-  const res = await axios.post('http://localhost:5000/api/content/upload',form,{
+  const res = await axios.post('https://e-study-zone-semv.onrender.com/api/content/upload',form,{
     headers:{
       'Content-type':'multipart/form-data'
     }
